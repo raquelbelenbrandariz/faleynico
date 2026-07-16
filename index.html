@@ -117,7 +117,7 @@
     .rsvp-ok p { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.4rem; color: var(--white); margin-bottom: .4rem; }
     .rsvp-ok span { font-size: .72rem; color: var(--mid); }
 
-    /* RSVP PILLS */
+    /* RSVP PILLS — comentado, descomentar para activar
     .rsvp-pills-wrap { display: flex; flex-direction: column; gap: 1rem; max-width: 360px; margin: 0 auto 2rem; }
     .pill-btn {
       width: 100%; min-height: 56px; padding: .9rem 1.5rem;
@@ -160,6 +160,7 @@
       .rsvp-pills-wrap { max-width: 100%; }
       .pill-btn { font-size: .6rem; min-height: 52px; }
     }
+    */
 
     /* REGALOS */
     #regalos { background: var(--bg); }
@@ -339,6 +340,7 @@
   </div>
 </section>
 
+<!-- SECCIÓN RSVP PILLS — comentada, descomentar para activar
 <section id="rsvp" style="display:none">
   <div class="container">
     <div class="rsvp-inner reveal">
@@ -347,14 +349,12 @@
       <div class="s-line"></div>
       <p>Confirmá tu asistencia con un toque — sin formularios ni complicaciones.</p>
 
-      <!-- Botones pill -->
       <div class="rsvp-pills-wrap" id="rsvpPills">
         <button class="pill-btn" id="pill-yes"   data-val="yes"   onclick="selectRsvp(this)">Asisto</button>
         <button class="pill-btn" id="pill-plus1" data-val="plus1" onclick="selectRsvp(this)">Asisto +1</button>
         <button class="pill-btn" id="pill-no"    data-val="no"    onclick="selectRsvp(this)">No asisto</button>
       </div>
 
-      <!-- Mensaje de confirmación -->
       <p class="rsvp-confirm-msg" id="rsvpMsg"></p>
       <p class="rsvp-confirm-sub" id="rsvpSub"></p>
       <button class="rsvp-change-btn" id="rsvpChangeBtn" onclick="resetRsvp()">
@@ -363,6 +363,7 @@
     </div>
   </div>
 </section>
+-->
 
 <section id="regalos" style="display:none">
   <div class="container">
@@ -425,7 +426,7 @@ const SECCIONES = {
   evento:     false,
   dresscode:  false,
   galeria:    false,
-  rsvp:       true,
+  rsvp:       false,
   regalos:    false,
   comoLlegar: false,
 };
@@ -465,7 +466,7 @@ setInterval(tick, 1000);
 function toggleMenu() { document.getElementById('mobileMenu').classList.toggle('open'); }
 function closeMenu()  { document.getElementById('mobileMenu').classList.remove('open'); }
 
-/* ─── RSVP PILLS ─── */
+/* ─── RSVP PILLS — comentado, descomentar para activar ───
 const RSVP_KEY = 'faleNicoRsvp2027';
 const RSVP_MSGS = {
   yes:   { main: '¡Genial, nos vemos ahí!',              sub: 'Tu lugar ya está reservado 🥂' },
@@ -487,7 +488,6 @@ function showRsvpMsg(val) {
   const chg = document.getElementById('rsvpChangeBtn');
   msg.textContent = RSVP_MSGS[val].main;
   sub.textContent = RSVP_MSGS[val].sub;
-  // trigger reflow para que la transición arranque desde 0
   void msg.offsetWidth;
   msg.classList.add('visible');
   sub.classList.add('visible');
@@ -506,13 +506,13 @@ function resetRsvp() {
   setTimeout(() => { msg.textContent = ''; sub.textContent = ''; }, 500);
 }
 
-// Restaurar selección previa al cargar
 (function initRsvp() {
   const saved = localStorage.getItem(RSVP_KEY);
   if (!saved) return;
   const btn = document.querySelector('.pill-btn[data-val="' + saved + '"]');
   if (btn) { btn.classList.add('selected'); showRsvpMsg(saved); }
 })();
+*/
 
 /* ─── SCROLL REVEAL ─── */
 const obs = new IntersectionObserver(entries => {
