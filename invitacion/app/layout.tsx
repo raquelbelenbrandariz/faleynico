@@ -12,7 +12,7 @@ const cinzel = Cinzel({ subsets: ["latin"], weight: ["400", "500"], variable: "-
 const jost = Jost({ subsets: ["latin"], weight: ["300", "400", "500"], variable: "--f-jost" });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://faleynico.com"),
+  metadataBase: new URL("https://faleynico.vercel.app"),
   title: "Fale & Nico · 06.03.2027",
   description: "¡Nos casamos! Guardá la fecha: 6 de marzo de 2027.",
   openGraph: {

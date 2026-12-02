@@ -263,7 +263,7 @@ export default function Home() {
       <footer>
         <p className="foot-names">Fale &amp; Nico</p>
         <p className="foot-date">06 · 03 · 2027 · Buenos Aires</p>
-        <p className="foot-contact">faleynico.com</p>
+        <p className="foot-contact">faleynico.vercel.app</p>
       </footer>
 
       <Reveal />
