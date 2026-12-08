@@ -169,7 +169,7 @@ export default function Home() {
               <p className="s-eye reveal">Confirmación</p>
               <h2 className="s-title reveal">¿Venís?</h2>
               <div className="s-line reveal" />
-              <p className="reveal">Confirmá tu asistencia antes del <strong style={{ color: "var(--white)" }}>{FECHA_LIMITE_RSVP}</strong>.</p>
+              <p className="reveal">Confirmá tu asistencia antes del <strong style={{ color: "var(--white)" }}>{FECHA_LIMITE_RSVP}</strong>.<br />La confirmación es individual: cada invitado completa la suya.</p>
               <div className="reveal"><RsvpForm /></div>
             </div>
           </div>

@@ -29,7 +29,7 @@ export async function POST(req: Request) {
     nombre,
     email: s(body.email, 160),
     asistencia: asistencia === "si" ? "Sí" : "No",
-    personas: asistencia === "si" ? Number(body.personas) || 1 : 0,
+    personas: asistencia === "si" ? 1 : 0, // la confirmación es individual
     restricciones: s(body.restricciones, 300),
     mensaje: s(body.mensaje, 1000),
   };

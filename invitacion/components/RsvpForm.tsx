@@ -27,7 +27,6 @@ export default function RsvpForm() {
           nombre,
           email: fd.get("email"),
           asistencia,
-          personas: asistencia === "si" ? fd.get("personas") : 0,
           restricciones: fd.get("restricciones"),
           mensaje: fd.get("mensaje"),
           // campo trampa contra bots (debe quedar vacío)
@@ -66,15 +65,7 @@ export default function RsvpForm() {
         <div className="f-field"><label htmlFor="email">Email</label><input id="email" name="email" type="email" placeholder="tu@email.com" autoComplete="email" /></div>
       </div>
       {asistencia !== "no" && (
-        <div className="f-row">
-          <div className="f-field">
-            <label htmlFor="personas">Número de personas</label>
-            <select id="personas" name="personas" defaultValue="1">
-              {[1, 2, 3, 4].map((n) => <option key={n} value={n}>{n} {n === 1 ? "persona" : "personas"}</option>)}
-            </select>
-          </div>
-          <div className="f-field"><label htmlFor="restricciones">Restricciones alimentarias</label><input id="restricciones" name="restricciones" type="text" placeholder="Celíaco, vegetariano..." /></div>
-        </div>
+        <div className="f-field"><label htmlFor="restricciones">Restricciones alimentarias</label><input id="restricciones" name="restricciones" type="text" placeholder="Celíaco, vegetariano..." /></div>
       )}
       <div className="f-field"><label htmlFor="mensaje">Mensaje para los novios</label><textarea id="mensaje" name="mensaje" placeholder="¡Dejennos un cariño!" /></div>
       <input type="text" name="website" tabIndex={-1} autoComplete="off" style={{ display: "none" }} aria-hidden="true" />
