@@ -131,7 +131,7 @@ export default function Home() {
             <h2 className="s-title reveal">Dress Code · Formal Elegante</h2>
             <div className="dress-grid reveal">
               <div className="dress-card"><p className="dtitle">Ellas</p><p>Vestido largo o cóctel elegante.</p></div>
-              <div className="dress-card"><p className="dtitle">Ellos</p><p>Traje formal con corbata o moño.</p></div>
+              <div className="dress-card"><p className="dtitle">Ellos</p><p>Traje formal con corbata.</p></div>
             </div>
             <div className="avoid-block reveal">
               <p className="avoid-title">Colores a evitar — Ellas</p>
@@ -147,7 +147,7 @@ export default function Home() {
                 </div>
               </div>
             </div>
-            <p className="dress-note reveal">También evitar el blanco, crema e ivori en toda su escala.<br />¡Gracias por acompañarnos con tanto estilo! 🤍</p>
+            <p className="dress-note reveal">¡Gracias por acompañarnos con tanto estilo! 🤍</p>
           </div>
         </section>
       )}
@@ -202,7 +202,6 @@ export default function Home() {
                 </div>
               </div>
             </div>
-            <p className="gift-note reveal">&quot;Su compañía en este día especial es el regalo más grande que podemos recibir.&quot;</p>
           </div>
         </section>
       )}

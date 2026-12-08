@@ -4,7 +4,7 @@ export const SECCIONES = {
   nosotros: true,
   evento: true,
   dresscode: true,
-  galeria: true,
+  galeria: false,
   rsvp: true,
   regalos: true,
   comoLlegar: true,
