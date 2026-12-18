@@ -183,7 +183,7 @@ export default function Home() {
             <p className="s-eye reveal">Lista de regalos</p>
             <h2 className="s-title reveal">El mejor regalo es tu presencia</h2>
             <div className="s-line reveal" />
-            <p className="gift-intro reveal">Si querés hacernos un regalo, podés transferir a cualquiera de nuestras cuentas:</p>
+            <p className="gift-intro reveal">Si quieren tener un detalle con nosotros, les dejamos nuestros datos:</p>
             <div className="gift-grid reveal">
               <div className="gift-card">
                 <svg className="icon" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" /><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" /></svg>
