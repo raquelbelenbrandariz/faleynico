@@ -189,6 +189,28 @@ section { padding: 6rem 0; }
 .hlink:hover { text-decoration: underline; }
 @media (max-width: 768px) { .hotel-grid { grid-template-columns: 1fr; } }
 
+/* Carrusel de hoteles */
+.hcar { position: relative; padding: 0 2.6rem; }
+.hcar-track { display: flex; gap: 1.5rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 4px 0; }
+.hcar-track::-webkit-scrollbar { display: none; }
+.hcar-card { flex: 0 0 calc((100% - 3rem) / 3); scroll-snap-align: start; text-decoration: none; color: inherit; align-items: center; text-align: center; padding: 2.2rem 1.4rem 1.8rem; background: var(--bg3); cursor: pointer; }
+.hcar-card .hname { min-height: 2.9em; display: flex; align-items: center; }
+.hcar-card .hlink { margin-top: .5rem; letter-spacing: .06em; }
+.hcar-card:hover .hlink { text-decoration: underline; }
+.hcar-icon { width: 26px; height: 26px; stroke: var(--gold); fill: none; stroke-width: 1.2; margin-bottom: .4rem; }
+.hcar-btn { position: absolute; top: calc(50% - .9rem); transform: translateY(-50%); width: 2rem; height: 2rem; border: 1px solid var(--stone); background: transparent; color: var(--gold); font-size: 1.3rem; line-height: 1; cursor: pointer; transition: border-color .2s; }
+.hcar-btn:hover { border-color: var(--gold); }
+.hcar-btn.prev { left: 0; }
+.hcar-btn.next { right: 0; }
+.hcar-dots { display: flex; justify-content: center; gap: .55rem; margin-top: 1.4rem; }
+.hcar-dots button { width: 6px; height: 6px; border-radius: 50%; border: none; padding: 0; background: var(--faint); cursor: pointer; transition: background .25s, transform .25s; }
+.hcar-dots button.on { background: var(--gold); transform: scale(1.3); }
+@media (max-width: 768px) {
+  .hcar { padding: 0; }
+  .hcar-btn { display: none; }
+  .hcar-card { flex-basis: 78%; scroll-snap-align: center; }
+}
+
 /* FOOTER */
 footer { background: var(--bg); padding: 3rem 2rem; text-align: center; border-top: 1px solid var(--stone); }
 .foot-names { font-family: var(--serif); font-style: italic; font-size: 1.5rem; color: var(--white); margin-bottom: .4rem; }

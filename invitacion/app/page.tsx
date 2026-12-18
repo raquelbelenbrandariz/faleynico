@@ -7,6 +7,7 @@ import Reveal from "@/components/Reveal";
 import Gallery from "@/components/Gallery";
 import RsvpForm from "@/components/RsvpForm";
 import CopyButton from "@/components/CopyButton";
+import HotelCarousel from "@/components/HotelCarousel";
 import { SECCIONES, FECHA_LIMITE_RSVP } from "@/lib/config";
 import { HOTELES } from "@/lib/hoteles";
 
@@ -225,7 +226,7 @@ export default function Home() {
               <div className="travel-card reveal" style={{ ["--d" as string]: ".24s" }}>
                 <svg className="icon" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /><polyline points="9,22 9,12 15,12 15,22" /></svg>
                 <p className="ttitle">Alojamiento</p>
-                <p>Opciones en Tigre y Pilar. <a href="#hoteles" className="inline-link">Ver hoteles sugeridos</a>.</p>
+                <p>Opciones en San Isidro, cerca de la Catedral. <a href="#hoteles" className="inline-link">Ver hoteles sugeridos</a>.</p>
               </div>
             </div>
 
@@ -242,17 +243,7 @@ export default function Home() {
                   ))}
                 </div>
               ) : (
-                <div className="hotel-grid">
-                  {HOTELES.map((h, i) => (
-                    <div key={h.nombre} className="hotel-card reveal" style={{ ["--d" as string]: `${(i % 3) * 0.12}s` }}>
-                      <p className="hname">{h.nombre}</p>
-                      <p className="hzona">{h.zona}{h.distancia ? ` · ${h.distancia}` : ""}</p>
-                      {h.nota && <p className="hnota">{h.nota}</p>}
-                      {h.telefono && <a className="hlink" href={`tel:${h.telefono.replace(/[^\d+]/g, "")}`}>{h.telefono}</a>}
-                      {h.link && <a className="hlink" href={h.link} target="_blank" rel="noopener noreferrer">Ver sitio →</a>}
-                    </div>
-                  ))}
-                </div>
+                <div className="reveal"><HotelCarousel hoteles={HOTELES} /></div>
               )}
             </div>
           </div>

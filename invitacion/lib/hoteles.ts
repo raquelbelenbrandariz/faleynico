@@ -21,4 +21,10 @@ export type Hotel = {
   nota?: string;
 };
 
-export const HOTELES: Hotel[] = [];
+export const HOTELES: Hotel[] = [
+  { nombre: "Hotel Alto San Isidro", zona: "San Isidro", link: "https://www.hotelaltosanisidro.com/es/index.html" },
+  { nombre: "San Isidro Plaza Hotel", zona: "San Isidro", link: "https://www.sanisidroplazahotel.com/es/index.html" },
+  { nombre: "Villa Isidro", zona: "San Isidro", link: "https://villaisidro.com.ar/" },
+  { nombre: "Posada de San Isidro", zona: "San Isidro", link: "https://www.instagram.com/posadadesanisidro/?hl=es" },
+  { nombre: "Hotel del Casco", zona: "San Isidro", link: "https://www.hoteldelcasco.com.ar/" },
+];
