@@ -195,11 +195,21 @@ export default function Home() {
               <div className="gift-card">
                 <svg className="icon" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" /><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" /></svg>
                 <p className="gtitle">Argentina</p>
-                <p>Banco Galicia · Dólares (USD)</p>
-                <p className="account">Alias: faleynico.laboda<br />CBU: 0070051130004044620391</p>
+                <p>Banco Galicia · Pesos (ARS)</p>
+                <p className="account">Alias: faleynico.laboda<br />CBU:<br /><span className="nw">0070051130004044620391</span></p>
                 <div className="copy-row">
                   <CopyButton text="faleynico.laboda" label="Copiar alias" />
                   <CopyButton text="0070051130004044620391" label="Copiar CBU" />
+                </div>
+              </div>
+              <div className="gift-card">
+                <svg className="icon" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" /><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" /></svg>
+                <p className="gtitle">Argentina</p>
+                <p>Banco Galicia · Dólares (USD)</p>
+                <p className="account">Alias: FYN.LABODA.USD<br />CBU:<br /><span className="nw">0070051131004011003582</span></p>
+                <div className="copy-row">
+                  <CopyButton text="FYN.LABODA.USD" label="Copiar alias" />
+                  <CopyButton text="0070051131004011003582" label="Copiar CBU" />
                 </div>
               </div>
             </div>

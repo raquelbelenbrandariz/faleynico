@@ -152,8 +152,8 @@ section { padding: 6rem 0; }
 
 /* REGALOS */
 #regalos { background: var(--bg); }
-.gift-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 1rem; }
-.gift-card { border: 1px solid var(--stone); padding: 2.2rem 2rem; text-align: center; transition: border-color .25s, transform .25s; }
+.gift-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 1rem; }
+.gift-card { border: 1px solid var(--stone); padding: 2.2rem 1.2rem; text-align: center; transition: border-color .25s, transform .25s; }
 .gift-card:hover { border-color: var(--gold); transform: translateY(-3px); }
 .gift-card .icon { width: 30px; height: 30px; margin-bottom: .9rem; }
 .gtitle { font-family: var(--caps); font-size: .62rem; letter-spacing: .2em; text-transform: uppercase; color: var(--white); margin-bottom: .7rem; }
@@ -162,7 +162,8 @@ section { padding: 6rem 0; }
 .copy-btn { margin-top: .8rem; background: none; border: 1px solid var(--stone); color: var(--mid); font-size: .56rem; letter-spacing: .18em; text-transform: uppercase; padding: .45rem .9rem; cursor: pointer; transition: border-color .2s, color .2s; }
 .copy-btn:hover { border-color: var(--gold); color: var(--gold); }
 .gift-intro { font-size: .88rem; line-height: 1.8; color: var(--mid); margin-bottom: 1.2rem; }
-.gift-card .account { word-break: break-all; font-family: var(--sans); font-weight: 400; font-size: .95rem; letter-spacing: .04em; line-height: 1.7; }
+.gift-card .account { overflow-wrap: anywhere; font-family: var(--sans); font-weight: 400; font-size: .95rem; letter-spacing: .02em; line-height: 1.7; }
+.gift-card .account .nw { white-space: nowrap; }
 .copy-row { display: flex; gap: .5rem; justify-content: center; flex-wrap: wrap; }
 .gift-note { margin-top: 2rem; text-align: center; font-family: var(--serif); font-style: italic; font-size: 1rem; line-height: 1.7; color: var(--mid); }
 
