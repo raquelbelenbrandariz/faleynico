@@ -11,7 +11,7 @@ export const SECCIONES = {
 };
 
 /* Fecha y hora de la fiesta (para la cuenta regresiva) */
-export const FECHA_BODA = "2027-03-06T21:00:00-03:00";
+export const FECHA_BODA = "2027-03-06T19:00:00-03:00";
 
 /* Fecha límite para confirmar */
 export const FECHA_LIMITE_RSVP = "06 de enero de 2027";

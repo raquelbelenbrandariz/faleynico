@@ -103,7 +103,7 @@ export default function Home() {
                 <p className="label">Fiesta</p>
                 <p className="val">Espacio Arena Golf</p>
                 <p className="sub">Tortuguitas · Buenos Aires</p>
-                <p className="hour">21:00 hs</p>
+                <p className="hour">19:00 hs</p>
               </div>
             </div>
 
